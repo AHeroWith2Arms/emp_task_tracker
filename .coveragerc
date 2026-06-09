@@ -1,0 +1,12 @@
+[run]
+source = employees,tasks_app,config
+omit =
+    */migrations/*
+    manage.py
+    */wsgi.py
+    */asgi.py
+    */admin.py
+
+[report]
+show_missing = True
+skip_empty = True
